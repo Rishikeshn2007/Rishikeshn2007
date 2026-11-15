@@ -27,7 +27,7 @@ I am a systems and backend engineer focused on building robust architectures, lo
 ### Core Competencies & Skills
 
 - **Artificial Intelligence & Vision Models**: Designing and implementing Retrieval-Augmented Generation (RAG) pipelines, neural network architectures, agentic AI workflows, and multimodal vision engines (facial recognition, semantic text-to-image search) using PyTorch, OpenCV, InsightFace, and LLM orchestration.
-- **Operating Systems & Low-Level Programming**: Writing efficient systems software in C, exploring OS kernel mechanisms (virtual memory paging, interrupts, and syscalls), and debugging low-level code using Linux tooling, GDB, and QEMU.
+- **Operating Systems & Low-Level Programming**: Architecting bare-metal 64-bit operating system kernels (x86-64 UEFI), PE32+ base-relocation engines, freestanding ELF64 dynamic loaders, on-device machine code compilers, and memory management in C and Assembly.
 - **Backend Development & Distributed Systems**: Architecting scalable, low-latency REST and WebSocket APIs, asynchronous event processing, and data persistence layers across PostgreSQL, SQLite, and Redis.
 - **Robotics & Embedded IoT**: Developing embedded firmware for ESP32 microcontrollers, handling sensor telemetry streams, edge computer vision processing, and motor control integration for autonomous rover systems.
 - **Linux & Systems Tooling**: Native Linux development workflows, shell scripting, POSIX system programming, Docker containerization, and Git.
@@ -99,13 +99,13 @@ Building state-of-the-art **AI** systems, **Vision models**, and **Agentic AI** 
 
 ### 🖥️ Operating Systems & Low-Level Programming
 
-Understanding and building systems from bare metal up through user space.
-- Systems programming in **C** and low-level architectural abstractions
-- **Low level programming**, memory layouts, paging, and kernel mechanisms
-- Exploring **OS** bootloaders, process scheduling, and hardware interfacing
-- Native **Linux** system programming, syscall analysis, QEMU, and GDB
+Building bare-metal systems and kernel software from firmware up to userspace.
+- Bare-metal **x86-64 UEFI** kernel architecture, PE32+ binaries, and long mode
+- Freestanding **ELF64** dynamic loaders, runtime relocation, and versioned ABI vtables
+- On-device **machine code compilers**, PE base-relocation fixup engines, and VFS
+- Low-level programming in **C99** and **x86-64 Assembly** with QEMU, OVMF, and GDB
 
-`OS` • `C` • `low level programming` • `Linux` • `POSIX` • `QEMU` • `GDB` • `Assembly`
+`UEFI` • `OS Kernel` • `x86-64` • `C99` • `Assembly` • `PE32+` • `ELF64` • `QEMU` • `Bare Metal`
 
 </td>
 
@@ -156,6 +156,25 @@ Engineering high-throughput, resilient **Backend development** architectures.
 <tr>
 <td width="50%" valign="top">
 
+### 🖥️ [GMU-OS (64-Bit UEFI)](https://github.com/Rishikeshn2007/GMU-OS-UEFI)
+**Bare-Metal 64-Bit Operating System Kernel & Runtime**
+
+> *A bare-metal x86-64 operating system booting via native UEFI firmware, featuring a custom PE32+ relocation synthesizer, an on-device C compiler, freestanding ELF64 dynamic loader, multi-volume FAT/USB VFS, and high-res GOP graphics.*
+
+- **Bare-Metal 64-Bit Long Mode Kernel**: Boots directly as a native PE32+ executable (`BOOTX64.EFI`) under UEFI firmware (tested on physical Intel Core i3 13th Gen hardware and QEMU/OVMF), breaking the 640 KB barrier to manage physical address space.
+- **Relocation Synthesizer & Compiler**: Custom binary post-processing (`fix_pe_reloc.py`) generating PE base-relocation blocks for ASLR; self-contained in-kernel C compiler generating relocatable x86-64 ELF executables on-device.
+- **Dynamic ELF64 Loader & VFS**: Custom runtime loader supporting dynamic symbol resolution (`ET_DYN`) with a versioned kernel ABI vtable, paired with a multi-volume storage driver supporting FAT12/16/32 and USB hot-plugging.
+- **Linear Framebuffer & Desktop**: Direct 1280×800 32-bit RGB rendering via UEFI GOP with custom 8×16 bitmap font, double-buffered UI dialogs, mouse cursor tracking, and in-kernel Nano editor.
+
+[![Architecture](https://img.shields.io/badge/Architecture-x86__64%20UEFI-0078D4?style=flat-square&logo=intel&logoColor=white)](#)
+[![Language](https://img.shields.io/badge/Language-C99%20%7C%20ASM-f34b7d?style=flat-square&logo=c&logoColor=white)](#)
+[![Binaries](https://img.shields.io/badge/Binaries-PE32%2B%20%7C%20ELF64-blueviolet?style=flat-square)](#)
+[![Firmware](https://img.shields.io/badge/Firmware-EDK2%20%7C%20OVMF%20%7C%20QEMU-00E5FF?style=flat-square&logoColor=0d1117)](#)
+[![OSDev](https://img.shields.io/badge/Systems-Bare--Metal%20OS-7928CA?style=flat-square)](#)
+
+</td>
+<td width="50%" valign="top">
+
 ### 👁️ [The-Eyes](https://github.com/Rishikeshn2007/The-eyes)
 **Multimodal Photo Indexing & Hybrid Search Engine**
 
@@ -172,7 +191,9 @@ Engineering high-throughput, resilient **Backend development** architectures.
 [![AI](https://img.shields.io/badge/AI-Multimodal%20Search-7928CA?style=flat-square)](#)
 
 </td>
-<td width="50%" valign="top">
+</tr>
+<tr>
+<td colspan="2" valign="top">
 
 ### 🎓 [Study Assistant](https://github.com/Rishikeshn2007/Study_assistent)
 **AI-Powered Full-Stack Learning Platform**
@@ -238,12 +259,12 @@ Engineering high-throughput, resilient **Backend development** architectures.
 <br/>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/ESP32-E7352C?style=for-the-badge&logo=espressif&logoColor=white" />
+  <img src="https://img.shields.io/badge/UEFI%20Firmware-0078D4?style=for-the-badge&logo=intel&logoColor=white" />
   <img src="https://img.shields.io/badge/Operating%20Systems-222222?style=for-the-badge&logo=linux&logoColor=white" />
   <img src="https://img.shields.io/badge/Low--Level%20Programming-00E5FF?style=for-the-badge&logoColor=0d1117" />
   <img src="https://img.shields.io/badge/QEMU%20Virtualization-FF6600?style=for-the-badge&logo=qemu&logoColor=white" />
   <img src="https://img.shields.io/badge/Assembly%20(x86)-6E4C13?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/Computer%20Networking-00599C?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/ESP32-E7352C?style=for-the-badge&logo=espressif&logoColor=white" />
 </p>
 
 <br/>
