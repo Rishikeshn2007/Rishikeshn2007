@@ -156,6 +156,24 @@ Engineering high-throughput, resilient **Backend development** architectures.
 <tr>
 <td width="50%" valign="top">
 
+### 👁️ [The-Eyes](https://github.com/Rishikeshn2007/The-eyes)
+**Multimodal Photo Indexing & Hybrid Search Engine**
+
+> *A lightweight, local multimodal photo indexing and retrieval engine combining facial recognition, semantic text-to-image search, and hybrid retrieval with embedded SQLite vector storage.*
+
+- **Multi-Modal Retrieval Pipeline**: Automated face detection and extraction via InsightFace (`buffalo_l`), semantic text-to-image search via Jina CLIP v2, and hybrid filtering combining identity with scene queries.
+- **Embedded Vector Storage**: High-dimensional vector embeddings stored directly in SQLite without requiring external vector database overhead.
+- **Full-Stack Performance**: Fast, asynchronous FastAPI backend paired with an intuitive React interface for indexing and visual querying.
+
+[![Python](https://img.shields.io/badge/Python-3.10+-3776AB?style=flat-square&logo=python&logoColor=white)](#)
+[![FastAPI](https://img.shields.io/badge/API-FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)](#)
+[![Vision](https://img.shields.io/badge/Vision-InsightFace%20%26%20CLIP-FF6F00?style=flat-square)](#)
+[![SQLite](https://img.shields.io/badge/Storage-SQLite%20Vectors-003B57?style=flat-square&logo=sqlite&logoColor=white)](#)
+[![AI](https://img.shields.io/badge/AI-Multimodal%20Search-7928CA?style=flat-square)](#)
+
+</td>
+<td width="50%" valign="top">
+
 ### 🖥️ [GMU-OS (64-Bit UEFI)](https://github.com/Rishikeshn2007/GMU-OS-UEFI)
 **Bare-Metal 64-Bit Operating System Kernel & Runtime**
 
@@ -173,24 +191,7 @@ Engineering high-throughput, resilient **Backend development** architectures.
 [![OSDev](https://img.shields.io/badge/Systems-Bare--Metal%20OS-7928CA?style=flat-square)](#)
 
 </td>
-<td width="50%" valign="top">
 
-### 👁️ [The-Eyes](https://github.com/Rishikeshn2007/The-eyes)
-**Multimodal Photo Indexing & Hybrid Search Engine**
-
-> *A lightweight, local multimodal photo indexing and retrieval engine combining facial recognition, semantic text-to-image search, and hybrid retrieval with embedded SQLite vector storage.*
-
-- **Multi-Modal Retrieval Pipeline**: Automated face detection and extraction via InsightFace (`buffalo_l`), semantic text-to-image search via Jina CLIP v2, and hybrid filtering combining identity with scene queries.
-- **Embedded Vector Storage**: High-dimensional vector embeddings stored directly in SQLite without requiring external vector database overhead.
-- **Full-Stack Performance**: Fast, asynchronous FastAPI backend paired with an intuitive React interface for indexing and visual querying.
-
-[![Python](https://img.shields.io/badge/Python-3.10+-3776AB?style=flat-square&logo=python&logoColor=white)](#)
-[![FastAPI](https://img.shields.io/badge/API-FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)](#)
-[![Vision](https://img.shields.io/badge/Vision-InsightFace%20%26%20CLIP-FF6F00?style=flat-square)](#)
-[![SQLite](https://img.shields.io/badge/Storage-SQLite%20Vectors-003B57?style=flat-square&logo=sqlite&logoColor=white)](#)
-[![AI](https://img.shields.io/badge/AI-Multimodal%20Search-7928CA?style=flat-square)](#)
-
-</td>
 </tr>
 <tr>
 <td colspan="2" valign="top">
